@@ -1,5 +1,9 @@
 # bech32
 
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg)
+
+
 A small, dependency-free Python implementation of **Bech32** and **Bech32m**
 address encoding — the checksummed base-32 format defined by
 [BIP-173](https://github.com/bitcoin/bips/blob/master/bip-0173.mediawiki) and
